@@ -454,6 +454,7 @@
         }
         .proj-status.accepted { color: var(--warm) }
         .proj-status.published { color: var(--glow) }
+        .proj-status.wip { color: var(--text-mid) }
 
         /* --- PUBLICATIONS --- */
         .pub {
@@ -844,7 +845,7 @@
                     <span class="tech">Python</span><span class="tech">ROS</span><span class="tech">CFD</span>
                 </div>
                 <a href="https://github.com/AdmiralCrow/Event-Triggered_Coverage_Planning_for_Towable_Sensing_Systems" class="proj-link" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> <span data-i18n="view_repo">View Repository</span></a>
-                <div class="proj-status accepted" data-i18n="proj1_status">&#10003; Accepted &mdash; IROS 2026</div>
+                <div class="proj-status published" data-i18n="proj1_status">&#10003; Published &mdash; IROS 2026</div>
             </div>
         </div>
 
@@ -885,6 +886,41 @@
 
         <div class="proj reveal">
             <div class="proj-top">
+                <img src="images/wayforge/coverage_path_satellite.png" alt="Wayforge coverage path on satellite imagery" class="proj-thumb">
+                <div class="proj-top-text">
+                    <h3>Wayforge</h3>
+                    <span class="proj-tag">PhD Research</span>
+                </div>
+            </div>
+            <div class="proj-body">
+                <p>GPS-to-waypoint coverage planning toolkit for aquatic robots. Segments navigable water from satellite imagery, generates full-coverage Spiral-STC paths, detects obstacles, recommends optimal robot, and exports Surveyor mission files. Supports multi-robot zone splitting and SkyFi/GeoTIFF imagery.</p>
+                <div class="proj-techs">
+                    <span class="tech">Python</span><span class="tech">GeoPandas</span><span class="tech">OpenCV</span><span class="tech">SciPy</span>
+                </div>
+                <a href="https://github.com/AdmiralCrow/wayforge" class="proj-link" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> <span>View Repository</span></a>
+            </div>
+        </div>
+
+        <div class="proj reveal">
+            <div class="proj-top">
+                <img src="images/scour_detection/kongsberg_line_detection.jpg" alt="Sonar scour detection with line overlay" class="proj-thumb">
+                <div class="proj-top-text">
+                    <h3>Scour Detection</h3>
+                    <span class="proj-tag">PhD Research &mdash; WIP</span>
+                </div>
+            </div>
+            <div class="proj-body">
+                <p>Sonar and camera ML pipeline for bridge pile scour detection at Miami Marine Stadium. Processes Kongsberg M3 and ARIS acoustic data with OpenCV line detection and YOLO11 oriented-box models. ROV camera segmentation via fine-tuned DeepLabV3 for underwater scene classification.</p>
+                <div class="proj-techs">
+                    <span class="tech">YOLO11</span><span class="tech">DeepLabV3</span><span class="tech">OpenCV</span><span class="tech">Python</span>
+                </div>
+                <a href="https://github.com/AdmiralCrow/ScourDetection2026" class="proj-link" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> <span>View Repository</span></a>
+                <div class="proj-status wip">&#9881; Work in Progress</div>
+            </div>
+        </div>
+
+        <div class="proj reveal">
+            <div class="proj-top">
                 <img src="odin-avatar.png" alt="Odin AI assistant" class="proj-thumb">
                 <div class="proj-top-text">
                     <h3>Odin AI</h3>
@@ -902,6 +938,7 @@
 
         <div class="proj reveal">
             <div class="proj-top">
+                <img src="images/bluerov/gui_camera_sonar.png" alt="BlueROV GUI with camera and sonar" class="proj-thumb">
                 <div class="proj-top-text">
                     <h3 data-i18n="proj5_title">BlueROV Platform</h3>
                     <span class="proj-tag" data-i18n="proj5_tag">Ongoing</span>
