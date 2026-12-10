@@ -86,7 +86,7 @@ Repo: [ScourDetection2026](https://github.com/AdmiralCrow/ScourDetection2026)
 
 ---
 
-### Event-Triggered Coverage Planning for Environmental Sensing *(Work in Progress)*
+### Event-Triggered Coverage Planning for Environmental Sensing *(Published — IROS)*
 Research implementation combining Spanning Tree Coverage (STC) with diffusion-informed refinement for environmental monitoring missions using towable sensing systems. Includes simulation environments, coverage planning algorithms, energy estimation, and drag force modeling for heterogeneous robot teams (UAV, ASV, AUV).
 
 **Tech:** Python, NumPy, Matplotlib, GeoPandas, Contextily
