@@ -3,30 +3,7 @@ PhD Research, Florida International University — AI & Robotics
 
 ---
 
-## Research & Robotics Projects
-
-### Scour Detection with Sonar & Camera ML
-Sonar data processing for bridge and pile scour detection at Miami Marine Stadium. Processes Kongsberg M3 and ARIS acoustic recordings into measurable 2D images and pile detections using OpenCV line detection and YOLO11 oriented-box models. ROV camera segmentation via fine-tuned DeepLabV3 classifies underwater scenes into water, structure, seabed, and ROV regions.
-
-**Tech:** Python, OpenCV, YOLO11, DeepLabV3, GCP Geolocation API, Folium, Tesseract OCR
-
-<p align="center">
-  <img src="images/scour_detection/kongsberg_sonar_raw.jpg" width="400" alt="Kongsberg sonar raw frame">
-  &nbsp;&nbsp;
-  <img src="images/scour_detection/kongsberg_line_detection.jpg" width="400" alt="Sonar with line detection overlay">
-</p>
-<p align="center"><em>Kongsberg M3 sonar frame — raw (left) vs. automated structure detection with measurements (right)</em></p>
-
-<p align="center">
-  <img src="images/scour_detection/kongsberg_yolo_detection.jpg" width="400" alt="YOLO oriented-box detections on sonar">
-  &nbsp;&nbsp;
-  <img src="images/scour_detection/metrics_sonar.png" width="400" alt="Sonar detection metrics">
-</p>
-<p align="center"><em>YOLO11 oriented-box structure detection (left) and pipeline metrics — 99% pile detection rate (right)</em></p>
-
-Repo: [ScourDetection2026](https://github.com/AdmiralCrow/ScourDetection2026)
-
----
+## Featured Projects
 
 ### Wayforge — Geolocation-to-Waypoint Motion Planning
 GPS-to-waypoint coverage planning toolkit for aquatic robots. Downloads satellite imagery, segments navigable water from land (including dark/murky Everglades water), generates full-coverage paths using Spiral Spanning-Tree Coverage (STC), detects obstacles from satellite imagery, recommends the best robot (BlueROV or ASV), and exports ready-to-load Surveyor mission files. Supports multi-robot zone splitting and external georeferenced imagery (SkyFi, GeoTIFF, drone).
@@ -63,27 +40,6 @@ Repo: [BlueRovControls](https://github.com/AdmiralCrow/BlueRovControls)
 
 ---
 
-### Event-Triggered Coverage Planning for Environmental Sensing
-Research implementation combining Spanning Tree Coverage (STC) with diffusion-informed refinement for environmental monitoring missions using towable sensing systems. Includes simulation environments, coverage planning algorithms, energy estimation, and drag force modeling for heterogeneous robot teams (UAV, ASV, AUV).
-
-**Tech:** Python, NumPy, Matplotlib, GeoPandas, Contextily
-
-<p align="center">
-  <img src="images/coverage_planning/event_triggered_coverage.png" width="450" alt="Event-triggered coverage with diffusion">
-</p>
-<p align="center"><em>STC coverage path with event-triggered diffusion refinement — 64x64 grid, MAE 0.0</em></p>
-
-Repo: [Large-Scale-Environmental-Understanding](https://github.com/AdmiralCrow/Large-Scale-Environmental-Understanding-with-Heterogeneous-Robotic-Teams)
-
----
-
-### AI-Driven Heterogeneous Robot Teams for Infrastructure Resilience
-Multi-robot collaboration framework for UAVs, ASVs, and AUVs to inspect critical infrastructure such as bridges. Integrates real-time federated learning for adaptive damage detection and 3D modeling via Structure-from-Motion for structural analysis.
-
-Repo: [AI-driven-Heterogeneous-Robot-Teams](https://github.com/AdmiralCrow/AI-driven-Heterogeneous-Robot-Teams-for-Critical-Infrastructure-Resilience)
-
----
-
 ### UAS Control Interface — Parrot ANAFI (Duke XPrize)
 Drone control GUI built for the XPrize rainforest competition. Provides object-avoidance guidance for less experienced pilots flying Parrot ANAFI drones in forest environments via Olympe/Sphinx. Includes FPV camera feed, gimbal control, and status messaging.
 
@@ -104,6 +60,50 @@ Data science project mapping global shark attack records using Google Maps Geolo
 **Tech:** Python, Pandas, GeoPandas, Folium, Google Maps API
 
 Repo: [Anthony_Portfolio](https://github.com/AdmiralCrow/Anthony_Portfolio/blob/projects/DSpr1_SharkAttacks.py)
+
+---
+
+### Scour Detection with Sonar & Camera ML *(Work in Progress)*
+Sonar data processing for bridge and pile scour detection at Miami Marine Stadium. Processes Kongsberg M3 and ARIS acoustic recordings into measurable 2D images and pile detections using OpenCV line detection and YOLO11 oriented-box models. ROV camera segmentation via fine-tuned DeepLabV3 classifies underwater scenes into water, structure, seabed, and ROV regions.
+
+**Tech:** Python, OpenCV, YOLO11, DeepLabV3, GCP Geolocation API, Folium, Tesseract OCR
+
+<p align="center">
+  <img src="images/scour_detection/kongsberg_sonar_raw.jpg" width="400" alt="Kongsberg sonar raw frame">
+  &nbsp;&nbsp;
+  <img src="images/scour_detection/kongsberg_line_detection.jpg" width="400" alt="Sonar with line detection overlay">
+</p>
+<p align="center"><em>Kongsberg M3 sonar frame — raw (left) vs. automated structure detection with measurements (right)</em></p>
+
+<p align="center">
+  <img src="images/scour_detection/kongsberg_yolo_detection.jpg" width="400" alt="YOLO oriented-box detections on sonar">
+  &nbsp;&nbsp;
+  <img src="images/scour_detection/metrics_sonar.png" width="400" alt="Sonar detection metrics">
+</p>
+<p align="center"><em>YOLO11 oriented-box structure detection (left) and pipeline metrics — 99% pile detection rate (right)</em></p>
+
+Repo: [ScourDetection2026](https://github.com/AdmiralCrow/ScourDetection2026)
+
+---
+
+### Event-Triggered Coverage Planning for Environmental Sensing *(Work in Progress)*
+Research implementation combining Spanning Tree Coverage (STC) with diffusion-informed refinement for environmental monitoring missions using towable sensing systems. Includes simulation environments, coverage planning algorithms, energy estimation, and drag force modeling for heterogeneous robot teams (UAV, ASV, AUV).
+
+**Tech:** Python, NumPy, Matplotlib, GeoPandas, Contextily
+
+<p align="center">
+  <img src="images/coverage_planning/event_triggered_coverage.png" width="450" alt="Event-triggered coverage with diffusion">
+</p>
+<p align="center"><em>STC coverage path with event-triggered diffusion refinement — 64x64 grid, MAE 0.0</em></p>
+
+Repo: [Large-Scale-Environmental-Understanding](https://github.com/AdmiralCrow/Large-Scale-Environmental-Understanding-with-Heterogeneous-Robotic-Teams)
+
+---
+
+### AI-Driven Heterogeneous Robot Teams for Infrastructure Resilience *(Work in Progress)*
+Multi-robot collaboration framework for UAVs, ASVs, and AUVs to inspect critical infrastructure such as bridges. Integrates real-time federated learning for adaptive damage detection and 3D modeling via Structure-from-Motion for structural analysis.
+
+Repo: [AI-driven-Heterogeneous-Robot-Teams](https://github.com/AdmiralCrow/AI-driven-Heterogeneous-Robot-Teams-for-Critical-Infrastructure-Resilience)
 
 ---
 
